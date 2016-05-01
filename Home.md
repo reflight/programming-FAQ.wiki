@@ -39,3 +39,7 @@ Windows 下直接用Git for Windows 非常直观
 #### 作为一个码农，你还需要了解什么？
 
 参看这篇文章：http://blog.cee.moe/secrets-that-a-programmer-should-know.html
+
+#### 其他参考资料
+
+[reddit programming wiki](https://www.reddit.com/r/programming/wiki/faq)
